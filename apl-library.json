@@ -1,0 +1,20 @@
+{
+  "name": "youtube_dl",
+  "package": "youtube-dl",
+  "version": "1.0.0",
+  "title": "مكتبة youtube_dl — مكتبة youtube_dl للغة APL للغة APL",
+  "description": "مكتبة youtube_dl للغة APL. كلمات عربية للغة APL تلف حزمة youtube_dl.",
+  "entry": "youtube_dl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "youtube-dl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "youtube_dl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-youtube_dl"
+}
